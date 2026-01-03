@@ -1,0 +1,16 @@
+{
+  "description": "Personal portfolio website",
+  "domain": "is-a-fullstack.dev",
+  "subdomain": "sumit",
+
+  "owner": {
+    "repo": "https://github.com/sumitprajapati1/portfolio",
+    "email": "prajapatisumit009@gmail.com"
+  },
+
+  "record": {
+    "CNAME": "sumit-prajapati.vercel.app"
+  },
+
+  "proxied": false
+}
